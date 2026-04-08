@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home Page</title>
+  <link rel="stylesheet" href="home.css">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar">
+      <h1>Feane</h1>
+      <ul class="nav-links">
+        <li><a href="Home.html">Home</a></li>
+        <li><a href="Menu.html">Menu</a></li>
+        <li><a href="About.html">About</a></li>
+        <li><a href="Book_table.html">Book Table</a></li>
+      </ul>
+      <div class="icons">
+        <i class="fa-solid fa-user"></i>
+        <i class="fa-solid fa-cart-shopping"></i>
+        <i class="fa-solid fa-magnifying-glass"></i>
+      </div>
+    </nav>
+  </header>
+<!-- Our Menu -->
+<div>
+  <h2>Our Menu</h2>
+</div>
+<div class="menu-filter">
+  <button class="active">All</button>
+  <button>Burger</button>
+  <button>Pizza</button>
+  <button>Pasta</button>
+  <button>Fries</button>
+</div>
+
+<div class="menu-grid">
+
+  <!-- Burger -->
+    <div class="menu-card" data-type="burger">
+    <img src="https://tse1.mm.bing.net/th/id/OIP.oQdlOFH8N39lDrn4EKlhCQHaEK?pid=Api&P=0&h=180" alt="Burger">
+    <div class="menu-content">
+      <h3>Cheese Burger</h3>
+      <p>Juicy cheese burger with fresh lettuce, tomato, and special sauce.</p>
+      <span class="price">$15</span>
+      <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i></button>
+    </div>
+  </div>
+
+  <div class="menu-card" data-type="burger">
+    <img src="https://tse3.mm.bing.net/th/id/OIP.FXHCtQua6VDlL72uUC-TuQHaEO?pid=Api&P=0&h=180" alt="Burger">
+    <div class="menu-content">
+      <h3>Beef Burger</h3>
+      <p>Delicious beef patty with crispy onions and fresh veggies.</p>
+      <span class="price">$17</span>
+      <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i></button>
+    </div>
+  </div>
+
+  <div class="menu-card" data-type="burger">
+    <img src="https://tse3.mm.bing.net/th/id/OIP.1iga5uTndtz8Yro5x-PTZwHaFh?pid=Api&P=0&h=180" alt="Burger">
+    <div class="menu-content">
+      <h3>Chicken Burger</h3>
+      <p>Grilled chicken with lettuce, tomato, and a creamy mayo sauce.</p>
+      <span class="price">$16</span>
+      <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i></button>
+    </div>
+  </div>
+
+  <!-- Pizza -->
+  <div class="menu-card" data-type="pizza">
+    <img src="https://tse1.mm.bing.net/th/id/OIP.Ct04r0akZsrq4kJxbe_MBwHaE8?pid=Api&P=0&h=180" alt="Pizza">
+    <div class="menu-content">
+      <h3>Margherita Pizza</h3>
+      <p>Classic pizza with fresh mozzarella, basil, and tomato sauce.</p>
+      <span class="price">$20</span>
+      <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i></button>
+    </div>
+  </div>
+
+  <div class="menu-card" data-type="pizza">
+    <img src="https://tse4.mm.bing.net/th/id/OIP.bwjVUDoGnyBSg1IAX2ZHIgHaEK?pid=Api&P=0&h=180" alt="Pizza">
+    <div class="menu-content">
+      <h3>Pepperoni Pizza</h3>
+      <p>Loaded with spicy pepperoni slices and melted cheese.</p>
+      <span class="price">$22</span>
+      <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i></button>
+    </div>
+  </div>
+
+  <div class="menu-card" data-type="pizza">
+    <img src="https://tse1.mm.bing.net/th/id/OIP.m515z_Uea7tBHXFF-fFP9AHaEJ?pid=Api&P=0&h=180" alt="Pizza">
+    <div class="menu-content">
+      <h3>Veggie Pizza</h3>
+      <p>Fresh vegetables and cheese on a crispy crust.</p>
+      <span class="price">$18</span>
+      <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i></button>
+    </div>
+  </div>
+
+  <!-- Pasta -->
+  <div class="menu-card" data-type="pasta">
+    <img src="https://tse2.mm.bing.net/th/id/OIP.dAySQMWSX36u9kCYsRY1CgHaE9?pid=Api&P=0&h=180" alt="Pasta">
+    <div class="menu-content">
+      <h3>Spaghetti Pasta</h3>
+      <p>Classic spaghetti tossed in rich tomato and basil sauce.</p>
+      <span class="price">$17</span>
+      <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i></button>
+    </div>
+  </div>
+
+  <div class="menu-card" data-type="pasta">
+    <img src="https://tse4.mm.bing.net/th/id/OIP.AgNy_BLKcepgozShN9-XIQHaEK?pid=Api&P=0&h=180" alt="Pasta">
+    <div class="menu-content">
+      <h3>Alfredo Pasta</h3>
+      <p>Creamy Alfredo pasta with parmesan and garlic flavor.</p>
+      <span class="price">$19</span>
+      <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i></button>
+    </div>
+  </div>
+
+  <!-- Fries -->
+  <div class="menu-card" data-type="fries">
+    <img src="https://tse3.mm.bing.net/th/id/OIP.JZrk35y4dWJW3sd03G5ztAHaE8?pid=Api&P=0&h=180" alt="Fries">
+    <div class="menu-content">
+      <h3>French Fries</h3>
+      <p>Crispy golden fries with a hint of sea salt.</p>
+      <span class="price">$7</span>
+      <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i></button>
+    </div>
+  </div>
+
+  <div class="menu-card" data-type="fries">
+    <img src="https://static.toiimg.com/thumb/55332663.cms?imgsize=317188&width=509&height=340" alt="Fries">
+    <div class="menu-content">
+      <h3>Cheese Fries</h3>
+      <p>Golden fries topped with melted cheddar cheese.</p>
+      <span class="price">$9</span>
+      <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i></button>
+    </div>
+  </div>
+
+  <!-- Extra items -->
+  <div class="menu-card" data-type="burger">
+    <img src="https://tse1.mm.bing.net/th/id/OIP.4DHsOQyJWuSD9HFuB8kNDgHaE7?pid=Api&P=0&h=180" alt="Burger">
+    <div class="menu-content">
+      <h3>Veggie Burger</h3>
+      <p>Healthy veggie patty with fresh veggies and sauce.</p>
+      <span class="price">$14</span>
+      <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i></button>
+    </div>
+  </div>
+
+  <div class="menu-card" data-type="pizza">
+    <img src="https://tse2.mm.bing.net/th/id/OIP.aRVEDF7qfHYyCb1SBW0fIQHaEK?pid=Api&P=0&h=180" alt="Pizza">
+    <div class="menu-content">
+      <h3>BBQ Chicken Pizza</h3>
+      <p>Grilled chicken with BBQ sauce and melted cheese.</p>
+      <span class="price">$23</span>
+      <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i></button>
+    </div>
+  </div>
+
+</div>
+<footer>
+    <div class="footer">
+        <div class="f1">
+            <h2>Contact Us</h2>
+            
+            <p>call +01 1234567890</p>
+            <p>demo@gmail.com</p>
+        </div>
+        <div class="f1">
+            <h2>Feane</h2>
+            <p>Necessary, making this the first true generator<br/> on the Internet. It uses a dictionary of over 200<br/> Latin words, combined with</p>
+            <h3><i class="fa-brands fa-facebook-f"></i><i class="fa-brands fa-twitter"></i><i class="fa-brands fa-linkedin-in"></i><i class="fa-brands fa-instagram"></i><i class="fa-brands fa-pinterest-p"></i></h3>
+        </div>
+        <div class="f1">
+            <h2>Opening Hours</h2>
+            <p>Everyday</p>
+            <p>10.00 Am -10.00 Pm</p>
+        </div>
+    </div>
+    <div class="p1">
+        <p>© 2025 All Rights Reserved By Free Html Templates</p>
+
+    </div>
+</footer>
+<script>
+const filterButtons = document.querySelectorAll('.menu-filter button');
+const menuCards = document.querySelectorAll('.menu-card');
+
+filterButtons.forEach(btn => {
+  btn.addEventListener('click', () => {
+    // Remove 'active' class from all buttons
+    filterButtons.forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+
+    const filter = btn.textContent.toLowerCase();
+
+    menuCards.forEach(card => {
+      if(filter === 'all' || card.dataset.type === filter){
+        card.style.display = 'block';
+      } else {
+        card.style.display = 'none';
+      }
+    });
+  });
+});
+</script>
+<!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js" crossorigin="anonymous"></script>
+</body>
+</html>

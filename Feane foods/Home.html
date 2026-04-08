@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home Page</title>
+  <link rel="stylesheet" href="home.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+<header>
+  <nav class="navbar">
+    <h1>Feane</h1>
+    <ul class="nav-links">
+      <li><a href="Home.html">Home</a></li>
+      <li><a href="Menu.html">Menu</a></li>
+      <li><a href="About.html">About</a></li>
+      <li><a href="Book_table.html">Book Table</a></li>
+    </ul>
+    <div class="icons">
+      <i class="fa-solid fa-user"></i>
+      <i class="fa-solid fa-cart-shopping"></i>
+      <i class="fa-solid fa-magnifying-glass"></i>
+    </div>
+  </nav>
+</header>
+
+<!-- Carousel -->
+<div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="https://img.freepik.com/premium-photo/hamburger-with-tomato-it_111797-1673.jpg" alt="Burger Slide 1">
+      <h1>Fast Food Restaurant</h1>
+      <p>Doloremque, itaque aperiam facilis rerum, commodi, temporibus sapiente<br/> ad mollitia laborum quam quisquam esse error unde.<br/> Tempora ex doloremque, labore, sunt repellat dolore, iste magni quos<br/> nihil ducimus libero ipsam.</p>
+      <button class="sliderbut">Order Now</button>
+    </div>
+    <div class="carousel-item">
+      <img src="https://img.freepik.com/premium-photo/hamburger-with-tomato-it_111797-1673.jpg">
+      <h1>Fast Food Restaurant</h1>
+      <p>Doloremque, itaque aperiam facilis rerum, commodi, temporibus sapiente<br/> ad mollitia laborum quam quisquam esse error unde.<br/> Tempora ex doloremque, labore, sunt repellat dolore, iste magni quos<br/> nihil ducimus libero ipsam.</p>
+      <button class="sliderbut">Order Now</button>
+    </div>
+    <div class="carousel-item">
+      <img src="https://img.freepik.com/premium-photo/hamburger-with-tomato-it_111797-1673.jpg">
+      <h1>Fast Food Restaurant</h1>
+      <p>Doloremque, itaque aperiam facilis rerum, commodi, temporibus sapiente<br/> ad mollitia laborum quam quisquam esse error unde.<br/> Tempora ex doloremque, labore, sunt repellat dolore, iste magni quos<br/> nihil ducimus libero ipsam.</p>
+      <button class="sliderbut">Order Now</button>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+<!-- Offers -->
+<div class="d-flex">
+  <div class="bd-highlight">
+    <img src="https://up.yimg.com/ib/th/id/OIP.0PAeTFUpPT5I4Z9lEl7RWwHaE7?pid=Api&rs=1&c=1&qlt=95&w=165&h=110">
+    <div class="text">
+      <h3>Tasty Thursdays</h3>
+      <p>20% <small>off</small></p>
+      <button class="but1">Order Now <i class="fa-solid fa-cart-shopping"></i></button>
+    </div>
+  </div>
+
+  <div class="bd-highlight">
+    <img src="https://sp.yimg.com/ib/th/id/OIP.zx2ekU7rE0-YMJ8rDD-rQQHaE7?pid=Api&w=148&h=148&c=7&dpr=2&rs=1">
+    <div class="text">
+      <h3>Pizza Days</h3>
+      <p>15% <small>off</small></p>
+      <button class="but1">Order Now <i class="fa-solid fa-cart-shopping"></i></button>
+    </div>
+  </div>
+</div>
+
+<!-- Our Menu -->
+<div>
+  <h2>Our Menu</h2>
+</div>
+<div class="menu-filter">
+  <button class="active">All</button>
+  <button>Burger</button>
+  <button>Pizza</button>
+  <button>Pasta</button>
+  <button>Fries</button>
+</div>
+
+<div class="menu-grid">
+
+  <!-- Burger -->
+    <div class="menu-card" data-type="burger">
+    <img src="https://tse1.mm.bing.net/th/id/OIP.oQdlOFH8N39lDrn4EKlhCQHaEK?pid=Api&P=0&h=180" alt="Burger">
+    <div class="menu-content">
+      <h3>Cheese Burger</h3>
+      <p>Juicy cheese burger with fresh lettuce, tomato, and special sauce.</p>
+      <span class="price">$15</span>
+      <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i></button>
+    </div>
+  </div>
+
+  <div class="menu-card" data-type="burger">
+    <img src="https://tse3.mm.bing.net/th/id/OIP.FXHCtQua6VDlL72uUC-TuQHaEO?pid=Api&P=0&h=180" alt="Burger">
+    <div class="menu-content">
+      <h3>Beef Burger</h3>
+      <p>Delicious beef patty with crispy onions and fresh veggies.</p>
+      <span class="price">$17</span>
+      <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i></button>
+    </div>
+  </div>
+
+  <div class="menu-card" data-type="burger">
+    <img src="https://tse3.mm.bing.net/th/id/OIP.1iga5uTndtz8Yro5x-PTZwHaFh?pid=Api&P=0&h=180" alt="Burger">
+    <div class="menu-content">
+      <h3>Chicken Burger</h3>
+      <p>Grilled chicken with lettuce, tomato, and a creamy mayo sauce.</p>
+      <span class="price">$16</span>
+      <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i></button>
+    </div>
+  </div>
+
+  <!-- Pizza -->
+  <div class="menu-card" data-type="pizza">
+    <img src="https://tse1.mm.bing.net/th/id/OIP.Ct04r0akZsrq4kJxbe_MBwHaE8?pid=Api&P=0&h=180" alt="Pizza">
+    <div class="menu-content">
+      <h3>Margherita Pizza</h3>
+      <p>Classic pizza with fresh mozzarella, basil, and tomato sauce.</p>
+      <span class="price">$20</span>
+      <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i></button>
+    </div>
+  </div>
+
+  <div class="menu-card" data-type="pizza">
+    <img src="https://tse4.mm.bing.net/th/id/OIP.bwjVUDoGnyBSg1IAX2ZHIgHaEK?pid=Api&P=0&h=180" alt="Pizza">
+    <div class="menu-content">
+      <h3>Pepperoni Pizza</h3>
+      <p>Loaded with spicy pepperoni slices and melted cheese.</p>
+      <span class="price">$22</span>
+      <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i></button>
+    </div>
+  </div>
+
+  <div class="menu-card" data-type="pizza">
+    <img src="https://tse1.mm.bing.net/th/id/OIP.m515z_Uea7tBHXFF-fFP9AHaEJ?pid=Api&P=0&h=180" alt="Pizza">
+    <div class="menu-content">
+      <h3>Veggie Pizza</h3>
+      <p>Fresh vegetables and cheese on a crispy crust.</p>
+      <span class="price">$18</span>
+      <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i></button>
+    </div>
+  </div>
+
+  <!-- Pasta -->
+  <div class="menu-card" data-type="pasta">
+    <img src="https://tse2.mm.bing.net/th/id/OIP.dAySQMWSX36u9kCYsRY1CgHaE9?pid=Api&P=0&h=180" alt="Pasta">
+    <div class="menu-content">
+      <h3>Spaghetti Pasta</h3>
+      <p>Classic spaghetti tossed in rich tomato and basil sauce.</p>
+      <span class="price">$17</span>
+      <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i></button>
+    </div>
+  </div>
+
+  <div class="menu-card" data-type="pasta">
+    <img src="https://tse4.mm.bing.net/th/id/OIP.AgNy_BLKcepgozShN9-XIQHaEK?pid=Api&P=0&h=180" alt="Pasta">
+    <div class="menu-content">
+      <h3>Alfredo Pasta</h3>
+      <p>Creamy Alfredo pasta with parmesan and garlic flavor.</p>
+      <span class="price">$19</span>
+      <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i></button>
+    </div>
+  </div>
+
+  <!-- Fries -->
+  <div class="menu-card" data-type="fries">
+    <img src="https://tse3.mm.bing.net/th/id/OIP.JZrk35y4dWJW3sd03G5ztAHaE8?pid=Api&P=0&h=180" alt="Fries">
+    <div class="menu-content">
+      <h3>French Fries</h3>
+      <p>Crispy golden fries with a hint of sea salt.</p>
+      <span class="price">$7</span>
+      <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i></button>
+    </div>
+  </div>
+
+  <div class="menu-card" data-type="fries">
+    <img src="https://static.toiimg.com/thumb/55332663.cms?imgsize=317188&width=509&height=340" alt="Fries">
+    <div class="menu-content">
+      <h3>Cheese Fries</h3>
+      <p>Golden fries topped with melted cheddar cheese.</p>
+      <span class="price">$9</span>
+      <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i></button>
+    </div>
+  </div>
+
+  <!-- Extra items -->
+  <div class="menu-card" data-type="burger">
+    <img src="https://tse1.mm.bing.net/th/id/OIP.4DHsOQyJWuSD9HFuB8kNDgHaE7?pid=Api&P=0&h=180" alt="Burger">
+    <div class="menu-content">
+      <h3>Veggie Burger</h3>
+      <p>Healthy veggie patty with fresh veggies and sauce.</p>
+      <span class="price">$14</span>
+      <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i></button>
+    </div>
+  </div>
+
+  <div class="menu-card" data-type="pizza">
+    <img src="https://tse2.mm.bing.net/th/id/OIP.aRVEDF7qfHYyCb1SBW0fIQHaEK?pid=Api&P=0&h=180" alt="Pizza">
+    <div class="menu-content">
+      <h3>BBQ Chicken Pizza</h3>
+      <p>Grilled chicken with BBQ sauce and melted cheese.</p>
+      <span class="price">$23</span>
+      <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i></button>
+    </div>
+  </div>
+
+</div>
+
+
+<!-- We Are Feane -->
+<div class="wearefeane">
+  <div class="wearefeaneimg">
+    <img src="https://themewagon.github.io/feane/images/about-img.png" alt="">
+  </div>
+  <div class="wearefeanetext">
+    <h2>We Are Feane</h2>
+    <p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+    <button class="but2">Read More</button>
+  </div>
+</div>
+
+<!-- Contact Form & Map -->
+<div class="contactmap">
+  <div class="contactform">
+    <form class="newsletter">
+      <h2>Book A Table</h2>
+      <input type="text" placeholder="Your Name" required>
+      <span><input type="number" placeholder="Phone Number" required></span>
+      <input type="email" placeholder="Your Email" required>
+      <span><input type="text" placeholder="No. of Persons" required></span>
+      <input type="date" placeholder="Date" required>
+      <span><input type="time" placeholder="Time" required></span>
+      <button type="submit">Book Now</button>
+    </form>
+  </div>
+  <div class="contactmap">
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3651.902634973634!2d90.40714367550754!3d23.750903894623736!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755b8b0b6f5c8e7%3A0xdea7c5a0b4aaf6e6!2sIttefaq%20Tower!5e0!3m2!1sen!2sbd!4v1700806326146!5m2!1sen!2sbd" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer>
+  <div class="footer">
+    <div class="f1">
+      <h2>Contact Us</h2>
+      <p>call +01 1234567890</p>
+      <p>demo@gmail.com</p>
+    </div>
+    <div class="f1">
+      <h2>Feane</h2>
+      <p>Necessary, making this the first true generator on the Internet. It uses a dictionary of over 200 Latin words, combined with</p>
+      <h3>
+        <i class="fa-brands fa-facebook-f"></i>
+        <i class="fa-brands fa-twitter"></i>
+        <i class="fa-brands fa-linkedin-in"></i>
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-pinterest-p"></i>
+      </h3>
+    </div>
+    <div class="f1">
+      <h2>Opening Hours</h2>
+      <p>Everyday</p>
+      <p>10.00 Am -10.00 Pm</p>
+    </div>
+  </div>
+  <div class="p1">
+    <p>© 2025 All Rights Reserved By Free Html Templates</p>
+  </div>
+</footer>
+
+<!-- JS for filtering -->
+<script>
+const filterButtons = document.querySelectorAll('.menu-filter button');
+const menuCards = document.querySelectorAll('.menu-card');
+
+filterButtons.forEach(btn => {
+  btn.addEventListener('click', () => {
+    // Remove 'active' class from all buttons
+    filterButtons.forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+
+    const filter = btn.textContent.toLowerCase();
+
+    menuCards.forEach(card => {
+      if(filter === 'all' || card.dataset.type === filter){
+        card.style.display = 'block';
+      } else {
+        card.style.display = 'none';
+      }
+    });
+  });
+});
+</script>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js" crossorigin="anonymous"></script>
+
+</body>
+</html>
